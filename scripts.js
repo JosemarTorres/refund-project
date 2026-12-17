@@ -1,4 +1,4 @@
-// Seleciona os itens do formulário.
+// Seleciona os items do formulário.
 const form = document.querySelector("form");
 const amount = document.getElementById("amount");
 const expense = document.getElementById("expense");
@@ -108,18 +108,18 @@ function expenseAdd(newExpense) {
 // Atualizar os totais 
 function updateTotals() {
   try {
-    // Recupera todos os itens(li) da lista(ul)
-    const itens = expenseList.children
+    // Recupera todos os items(li) da lista(ul)
+    const items = expenseList.children
 
-    // Atualiza a quantidade de itens na lista
-    expensesQuantity.textContent = `${itens.length} ${itens.length > 1 ? "despesas" : "despesa"}`
+    // Atualiza a quantidade de items na lista
+    expensesQuantity.textContent = `${items.length} ${items.length > 1 ? "despesas" : "despesa"}`
 
     // Variável para incrementar o total 
     let total = 0
 
     // Percorre cada item(li) da lista(ul)
-    for (let item = 0; item < itens.length; item++){
-      const itemAmount = itens[item].querySelector(".expense-amount") 
+    for (let item = 0; item < items.length; item++){
+      const itemAmount = items[item].querySelector(".expense-amount") 
 
       // remove caracteres não numéricos e substitui vírgula por ponto.
       let value = itemAmount.textContent.replace(/[^\d,]/g, "").replace(",", ".")
@@ -155,7 +155,7 @@ function updateTotals() {
   }
 }
 
-// Evento que captura o clique nos itens(li) da lista(ul)
+// Evento que captura o clique nos items(li) da lista(ul)
 expenseList.addEventListener("click", (event) => {
   if(event.target.classList.contains("remove-icon")){
     // Obtém a li pai do elemento clicado
@@ -175,6 +175,6 @@ function formClear(){
   category.value = ""
   expense.value = ""
 
-  // Coloca o foco no input de amount.
+  // Coloca o foco no input de expense.
   expense.focus()
 }
