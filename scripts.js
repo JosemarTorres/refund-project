@@ -94,6 +94,9 @@ function expenseAdd(newExpense) {
     // Adiciona o item na lista.
     expenseList.append(expenseItem)
 
+    // Limpa o formulário para adicionar um novo item.
+    formClear()
+
     // Atualiza os totais.
     updateTotals()
   } catch (error){
@@ -164,3 +167,14 @@ expenseList.addEventListener("click", (event) => {
   // Atualiza os totais. 
   updateTotals()
 })
+
+// Limpa dos campos 
+function formClear(){
+  // Limpa os inputs.
+  amount.value = ""
+  category.value = ""
+  expense.value = ""
+
+  // Coloca o foco no input de amount.
+  expense.focus()
+}
