@@ -155,7 +155,12 @@ function updateTotals() {
 // Evento que captura o clique nos itens(li) da lista(ul)
 expenseList.addEventListener("click", (event) => {
   if(event.target.classList.contains("remove-icon")){
-    
-    console.log(event)
+    // Obtém a li pai do elemento clicado
+    const item = event.target.closest(".expense")
+
+    // Remove o item da lista
+    item.remove()
   }
+  // Atualiza os totais. 
+  updateTotals()
 })
