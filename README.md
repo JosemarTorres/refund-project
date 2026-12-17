@@ -69,4 +69,4 @@ Não há dependências externas ou necessidade de instalação de pacotes.
   git clone https://github.com/JosemarTorres/refund-project.git
   ```
 2. Abra a pasta do projeto.
-3. Execute o arquivo `index.html` no navegador.
+3. Clique com o botão direito no arquivo `index.html` e execute no navegador.
