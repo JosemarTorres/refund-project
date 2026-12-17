@@ -1,52 +1,24 @@
-# Refund — Solicitação de Reembolso (RocketSeat)
+# Refund — Gerenciador de Reembolsos
 
 ![Logo do projeto](./img/logo.svg)
 
-Aplicação web para cadastrar despesas e acompanhar o valor total das solicitações de reembolso.
+Aplicação web para registro e gerenciamento de despesas, com listagem dinâmica e acompanhamento automático dos valores registrados.
 
 ## Preview da aplicação
 
-### Tela inicial
-
-![Tela inicial da aplicação](./screenshots/preview.png)
-
-### Cadastro de uma despesa
-
-![Cadastro de despesa](./screenshots/expense-registration.png)
-
-### Lista e cálculo do total
-
-![Lista de despesas e valor total](./screenshots/list-expenses.png)
-
-## Sobre o projeto
-
-O **Refund** permite registrar despesas informando:
-
-- Nome da despesa
-- Categoria
-- Valor
-
-As despesas são exibidas em uma lista, com cálculo automático do valor total. O usuário também pode remover itens cadastrados.
+![Preview da aplicação](./screenshots/project-visualization.gif)
 
 ## Funcionalidades
 
-- Cadastro de novas despesas
-- Seleção entre cinco categorias
-- Formatação automática do valor em reais
-- Cálculo automático do total
-- Contagem das despesas adicionadas
-- Remoção de despesas
-- Interface responsiva para celular, tablet e computador
-
-## Como funciona
-
-1. Informe o nome da despesa.
-2. Selecione uma categoria.
-3. Digite o valor.
-4. Clique em **Adicionar despesa**.
-5. O item será exibido na lista ao lado.
-6. O total e a quantidade de despesas serão atualizados automaticamente.
-7. Clique no ícone de remoção para excluir uma despesa.
+- Cadastro de despesas com nome, categoria e valor.
+- Seleção entre cinco categorias de despesas.
+- Formatação automática de valores em reais (BRL).
+- Listagem dinâmica das despesas cadastradas.
+- Cálculo automático do valor total.
+- Contagem de despesas adicionadas.
+- Remoção de despesas individuais.
+- Validação e tratamento das entradas do usuário.
+- Interface responsiva para diferentes dispositivos.
 
 ## Categorias disponíveis
 
@@ -58,9 +30,17 @@ As despesas são exibidas em uma lista, com cálculo automático do valor total.
 
 - HTML5
 - CSS3
-- JavaScript
+- JavaScript (ES6+)
 
-Não há dependências externas ou necessidade de instalação de pacotes.
+## O que aprendi
+
+Durante o desenvolvimento deste projeto, pratiquei:
+
+- Manipulação do DOM para criar, remover e atualizar elementos dinamicamente.
+- Gerenciamento de eventos com `addEventListener`.
+- Validação e tratamento de entradas do usuário.
+- Utilização de funções para organizar e reutilizar código.
+- Formatação de valores monetários.
 
 ## Como executar
 
@@ -68,5 +48,5 @@ Não há dependências externas ou necessidade de instalação de pacotes.
   ```bash
   git clone https://github.com/JosemarTorres/refund-project.git
   ```
-2. Abra a pasta do projeto.
+2. Abra a pasta `refund-project` no Explorador de Arquivos.
 3. Clique com o botão direito no arquivo `index.html` e execute no navegador.
