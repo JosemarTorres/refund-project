@@ -138,7 +138,7 @@ function updateTotals() {
 
     // Cria a span para adicionar o R$ formatado 
     const symbolBRL = document.createElement("small")
-    symbolBRL.textContent = "R$" + total
+    symbolBRL.textContent = "R$" 
 
     // Formata o valor e remove o "R$" que será exibido pela small.
     total = formatCurrencyBRL(total).toUpperCase().replace("R$", "")
