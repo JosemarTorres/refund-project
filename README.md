@@ -66,7 +66,7 @@ Não há dependências externas ou necessidade de instalação de pacotes.
 
 1. Clone este repositório:
   ```bash
-  git clone https://github.com/JosemarTorres/project-quicklist.git
+  git clone https://github.com/JosemarTorres/refund-project.git
   ```
 2. Abra a pasta do projeto.
 3. Execute o arquivo `index.html` no navegador.
