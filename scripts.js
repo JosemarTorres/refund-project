@@ -6,6 +6,7 @@ const category = document.getElementById("category");
 
 // Seleciona os elementos da lista
 const expenseList = document.querySelector("ul")
+const expensesTotal = document.querySelector("aside header h2")
 const expensesQuantity = document.querySelector("aside header p span")
 
 // Capturando o evento de input.
@@ -115,8 +116,24 @@ function updateTotals() {
 
     // Percorre cada item(li) da lista(ul)
     for (let item = 0; item < itens.length; item++){
-      const itemAmount = item[item].querySelector(".expense-amount") 
+      const itemAmount = itens[item].querySelector(".expense-amount") 
+
+      // remove caracteres não numéricos e substitui vírgula por ponto.
+      let value = itemAmount.textContent.replace(/[^\d]/g, "").replace(",", ".")
+
+      // Converte o valor para float
+      value = parseFloat(value)
+
+      // Verifica se o número é válido
+      if(isNaN(value)) {
+        return alert("Não foi possível calcular o total. O valor não parece ser um número.")
+      }
+
+      // Incrementar o valor total 
+      total += Number(value) 
     }
+
+    expensesTotal.textContent = total
 
   } catch (error) {
     console.log(error)
